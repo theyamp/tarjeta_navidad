@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una carta de Navidad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <canvas class="snow" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <div class="holder">
+      <div class="intro">
+        <div class="tilt">
+          <button class="envelope" type="button" aria-label="Abrir el sobre">
+            <span class="envelope__shadow"></span>
+            <span class="envelope__back"></span>
+            <span class="envelope__front"></span>
+            <span class="envelope__address">Para Tania<span data-field="recipient"></span><i></i><i></i></span>
+            <span class="envelope__flap"></span>
+            <span class="ribbon">
+              <svg class="ribbon__bow" viewBox="0 0 80 50" aria-hidden="true">
+                <path d="M40 20C24 0 6 6 10 18s20 6 30 2C56 0 74 6 70 18s-20 6-30 2M40 20 28 46M40 20 54 45"/>
+              </svg>
+            </span>
+            <svg class="postmark" viewBox="0 0 90 60" aria-hidden="true">
+              <circle cx="30" cy="30" r="24"/><circle cx="30" cy="30" r="17"/>
+              <path d="M48 20q10-6 20 0t20 0M52 30q9-6 18 0t18 0M48 40q10-6 20 0t20 0"/>
+            </svg>
+            <svg class="seal" viewBox="0 0 60 70" aria-hidden="true">
+              <rect class="seal__paper" x="4" y="4" width="52" height="62"/>
+              <rect class="seal__teeth" x="4" y="4" width="52" height="62"/>
+              <rect class="seal__field" x="11" y="11" width="38" height="48"/>
+              <path class="seal__star" d="m30 20 4 11h11l-9 7 3 12-9-7-9 7 3-12-9-7h11z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <article class="card" tabindex="-1" inert aria-labelledby="card-title">
+      <svg class="star" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2v60M2 32h60M18 18l28 28M46 18 18 46"/>
+        <path d="m32 16 4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+      </svg>
+      <svg class="pine" viewBox="0 0 120 90" aria-hidden="true">
+        <path d="M2 4Q60 30 112 80M22 14l4 22M22 14l22-2M44 27l3 24M44 27l25-4M68 45l1 23M68 45l24-3M90 61v18M90 61l20 1"/>
+      </svg>
+      <h1 class="card__title" id="card-title">Querida Mikimomo <span data-field="recipient"></span>:</h1>
+      <p class="card__message"></p>
+      <p class="card__sender">Con mucho odio:<strong data-field="sender"></strong></p>
+    </article>
+
+    <div class="controls" inert>
+      <button class="btn" type="button" data-action="close">Cerrar sobre</button>
+      <button class="btn" type="button" data-action="replay">Leer de nuevo</button>
+    </div>
+    <p class="hint">Toca el sobre o arrastra la solapa hacia arriba</p>
+  </main>
+</body>
+</html>
